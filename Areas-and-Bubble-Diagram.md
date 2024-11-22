@@ -40,7 +40,5 @@ In my layout I have nine different areas that the player can explore on my map. 
 
 ### Gameplay
 
-#Layout
-![Screenshot 2024-11-22 005250](https://github.com/user-attachments/assets/5132c324-19e2-4111-90aa-2efc696ffb2d)
 
 
