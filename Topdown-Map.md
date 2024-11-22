@@ -6,5 +6,5 @@
 (PICTURE HERE)
 
 
-# Bowie's Cafe
+## Bowie's Cafe
 (PICTURE HERE)
