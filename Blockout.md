@@ -1,4 +1,1 @@
-(Explain text here)
-
-
-(Video link here)
+While creating my block out for my map I started with building out my rooms first, this helped me envision what I wanted to happen in that room.  For example, in the anteroom I put boxes in the middle of the room making it hard for enemies to see the player once they come out of the vents.  This is something I do often in my map, this gives the player a chance to gather themselves before a fight.  In the white hallway I do something different by putting pillars down the hallway so the player can go back and forth using the pillars as cover. 
